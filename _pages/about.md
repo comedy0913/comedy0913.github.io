@@ -17,7 +17,7 @@ I am a first-year Ph.D. student in Computer Science and Technology at [Xi'an Jia
 My research interests lie in 3D vision and world models. I am always open to collaboration — feel free to drop me an email!
 
 # 🔥 News
-- *2026.10*: &nbsp;🎉🎉 **GeoGSplat** is now available on arXiv.
+- *2026.10*: &nbsp;🎉🎉 **GeoGSplat** is accepted by **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 I started my Ph.D. at XJTU, jointly supervised by Prof. Wei Ke and Prof. Tong Zhang.
 - *2026.06*: &nbsp;🎉🎉 One paper is accepted by **Neurocomputing**.
 - *2026.06*: &nbsp;💼 I joined HorizonRobotics as an Algorithm Intern.
