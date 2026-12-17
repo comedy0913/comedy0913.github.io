@@ -11,7 +11,7 @@
   <meta property="og:image" content="assets/social-card.jpg">
   <title>GeoGSplat: Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting</title>
   <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <link rel="stylesheet" href="nvs-section.css?v=5">
   <script type="module" src="app.js?v=3"></script>
   <script type="module" src="nvs-embed.js?v=3"></script>
@@ -25,14 +25,14 @@
   </header>
   <main id="main">
     <section class="hero section-wrap">
-      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> ICLR 2027 &nbsp;·&nbsp; FEED-FORWARD 3D RECONSTRUCTION &amp; NOVEL VIEW SYNTHESIS</p>
+      <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> FEED-FORWARD 3D RECONSTRUCTION &amp; NOVEL VIEW SYNTHESIS</p>
       <h1><span class="title-name">GeoGSplat</span><br>Geometry-Grounded<br><span class="title-last">Non-Pixel-Aligned Gaussian Splatting</span></h1>
       <div class="authors" aria-label="Authors">
         <span>Jiale Wang<sup>1,3*</sup></span><span>Chen Zhao<sup>2*</sup></span><span>Haoyang Zhang<sup>3</sup></span><span>Yanhao Wu<sup>1,3</sup></span><span>Fei He<sup>3</sup></span><span>Yanhu Shan<sup>3</sup></span><span>Rui Wu<sup>3</sup></span><span>Wei Ke<sup>1</sup></span><span>Tong Zhang<sup>4‡</sup></span>
       </div>
       <div class="affiliations"><a href="https://xjtu.edu.cn" target="_blank" rel="noopener"><sup>1</sup> Xi’an Jiaotong University</a><a href="https://www.epfl.ch" target="_blank" rel="noopener"><sup>2</sup> EPFL</a><a href="https://horizon.ai" target="_blank" rel="noopener"><sup>3</sup> Horizon Robotics</a><a href="https://ucas.ac.cn" target="_blank" rel="noopener"><sup>4</sup> University of the Chinese Academy of Sciences</a></div>
       <p class="contribution">* Equal contribution &nbsp; · &nbsp; ‡ Corresponding author</p>
-      <div class="hero-actions"><a class="button" href="https://arxiv.org/abs/2610.36760" target="_blank" rel="noopener"><span aria-hidden="true">▤</span> Paper</a><a class="button" href="https://github.com/comedy0913/GeoGSplat" target="_blank" rel="noopener"><span aria-hidden="true">&lt;/&gt;</span> Code</a></div>
+      <div class="venue"><span>ICLR 2027</span></div><div class="hero-actions"><a class="button" href="https://arxiv.org/abs/2610.36760" target="_blank" rel="noopener"><span aria-hidden="true">▤</span> Paper</a><a class="button" href="https://github.com/comedy0913/GeoGSplat" target="_blank" rel="noopener"><span aria-hidden="true">&lt;/&gt;</span> Code</a></div>
       <figure class="hero-figure" id="overview-figure" aria-labelledby="overview-caption">
         <a class="hero-figure-image" href="assets/downloads/teaser.pdf" target="_blank" rel="noopener" aria-label="Open the original Figure 1"><img src="assets/figures/teaser.webp" width="3806" height="1114" alt="Figure 1: input images, TokenGS and GeoGSplat reconstructions and novel-view renderings, alongside a comparison of reconstruction quality, rendering quality, and Gaussian count." fetchpriority="high"></a>
         <figcaption id="overview-caption"><p><span class="figure-number">FIGURE 1 / OVERVIEW</span> GeoGSplat combines Anchor and Triplane representations for 3D reconstruction and novel view synthesis. Larger bubbles indicate more Gaussians.</p><a class="text-link" href="assets/downloads/teaser.pdf" target="_blank" rel="noopener">Original figure ↗</a></figcaption>
@@ -124,7 +124,7 @@
       <div class="distance-story"><div><p class="eyebrow">VIEWPOINT-DISTANCE ANALYSIS</p><h3>Novel view synthesis under<br>larger viewpoint changes</h3><p>GeoGSplat and TokenGS are compared along the same target-view trajectories with fixed context views. Performance is similar near the context cameras, and GeoGSplat’s PSNR advantage grows with target-context distance.</p><p class="section-note">Target-context distance is the distance from the target camera center to the nearest context camera center. PSNR is computed on target pixels visible in at least one context view.</p></div><img src="assets/figures/distance.webp" alt="Figure 5: PSNR and the GeoGSplat advantage over TokenGS at increasing target-context distances" loading="lazy"></div>
     </div></section>
 
-    <section id="citation" class="citation-section section-wrap"><div><p class="eyebrow">ICLR 2027</p><h2>Paper and citation</h2><p>The paper is available on arXiv.<br>If you find this work useful, please cite:</p><a class="button" href="https://arxiv.org/abs/2610.36760" target="_blank" rel="noopener">Paper</a></div><div class="citation-box"><div><span>BIBTEX</span><button id="copy-citation" aria-label="Copy BibTeX citation">Copy ↗</button></div><pre id="bibtex">@misc{wang2026geogsplat,
+    <section id="citation" class="citation-section section-wrap"><div><p class="eyebrow">PREPRINT</p><h2>Paper and citation</h2><p>The paper is available on arXiv.<br>If you find this work useful, please cite:</p><a class="button" href="https://arxiv.org/abs/2610.36760" target="_blank" rel="noopener">Paper</a></div><div class="citation-box"><div><span>BIBTEX</span><button id="copy-citation" aria-label="Copy BibTeX citation">Copy ↗</button></div><pre id="bibtex">@misc{wang2026geogsplat,
   title         = {GeoGSplat: Geometry-Grounded
                    Non-Pixel-Aligned Gaussian Splatting},
   author        = {Jiale Wang and Chen Zhao
