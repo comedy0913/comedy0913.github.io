@@ -63,3 +63,4 @@ tbody th{font-size:12px;background:transparent;color:inherit}tbody tr.ours th{fo
 @media(max-width:680px){.analysis-figure{margin-top:24px}.analysis-figure-media{padding:10px}.analysis-figure-media img{min-width:640px;max-width:none}.analysis-figure figcaption{flex-direction:column;gap:10px}.analysis-figure figcaption p{font-size:10px}.analysis-figure figcaption .text-link{margin-top:0;font-size:10px}}
 @media(max-width:760px){.site-header nav{display:none}}
 @media(min-width:900px){.section-heading>p{max-width:420px}}
+.venue{display:flex;justify-content:center;margin-top:18px}.venue span{display:inline-flex;align-items:center;padding:5px 14px;border:1px solid rgba(19,123,116,.35);border-radius:999px;background:rgba(19,123,116,.08);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:1.5px}.venue+.hero-actions{margin-top:14px}
