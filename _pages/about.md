@@ -25,7 +25,7 @@ My research interests lie in 3D vision and world models. I am always open to col
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/GeoGSplat.webp' alt="GeoGSplat" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/GeoGSplat.webp' alt="GeoGSplat" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [GeoGSplat: Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting](https://arxiv.org/abs/2610.36760)
