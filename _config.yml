@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Jiale Wang"
-  avatar           : "images/mypic.jpg"
+  avatar           : "images/mypic.jpg?v=2"
   bio              : "Ph.D. student at Xi'an Jiaotong University"
   location         : "Beijing, China"
   employer         : "Xi'an Jiaotong University"
